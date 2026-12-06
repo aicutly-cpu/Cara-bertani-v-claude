@@ -6,7 +6,7 @@ on:
       concurrency:
         description: 'Render concurrency'
         required: false
-        default: '4'
+        default: '2'
         type: string
       frames:
         description: 'Frame range to render (e.g. "0-300", leave empty for full video)'
