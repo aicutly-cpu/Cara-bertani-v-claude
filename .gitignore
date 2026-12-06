@@ -1,0 +1,13 @@
+node_modules/
+out/
+.venv/
+# public/audio/ sengaja TIDAK di-ignore — berisi audio narasi proyek
+projects/*/final.json
+projects/*/sheet.json
+projects/*/storyboard.json
+lab/target/target_sheet.jpg
+*.pyc
+__pycache__/
+.DS_Store
+*.mp4
+*.mov

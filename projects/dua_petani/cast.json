@@ -1,0 +1,38 @@
+{
+  "agus": {
+    "skin": "#c98f63",
+    "hair": { "style": "farmerHat", "color": "#d8b866" },
+    "outfit": {
+      "torso": { "kind": "plain", "color": "#2f6fb8" },
+      "sleeves": { "color": "#2f6fb8", "length": 1 },
+      "legs": { "color": "#7a5233", "length": 1, "shoes": "#3a2a1e" }
+    }
+  },
+  "rozak": {
+    "skin": "#b07a52",
+    "hair": { "style": "farmerHat", "color": "#8a6a3a" },
+    "outfit": {
+      "torso": { "kind": "plaid", "color": "#1f7a4d", "color2": "#145233" },
+      "sleeves": { "color": "#1f7a4d", "length": 1 },
+      "legs": { "color": "#2b2f3a", "length": 1, "shoes": "#15171d" }
+    }
+  },
+  "warga1": {
+    "skin": "#d9a27a",
+    "hair": { "style": "tufts", "color": "#1c1a1a" },
+    "outfit": {
+      "torso": { "kind": "plain", "color": "#9a3b3b" },
+      "sleeves": { "color": "#9a3b3b", "length": 0.4 },
+      "legs": { "color": "#4a4a52", "shoes": "#222222" }
+    }
+  },
+  "warga2": {
+    "skin": "#b98562",
+    "hair": { "style": "bald", "color": "#000000" },
+    "outfit": {
+      "torso": { "kind": "stripes", "color": "#d8d2c0", "color2": "#8a3a5c", "bands": 5 },
+      "sleeves": { "color": "#d8d2c0", "length": 0.4 },
+      "legs": { "color": "#5a4a3a", "shoes": "#2a2018" }
+    }
+  }
+}

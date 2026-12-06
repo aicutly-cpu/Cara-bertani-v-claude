@@ -1,0 +1,644 @@
+{
+ "fps": 30,
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "note": "9:16; default skill 720x960 = 3:4, perlu override width/height"
+ },
+ "audio": "public/voiceover/master.mp3",
+ "durationSeconds": 206.028,
+ "durationInFrames": 6181,
+ "totalWords": 424,
+ "timingMethod": "batas kalimat = timings.json (diverifikasi silencedetect); waktu per kata = estimasi suku kata + jeda frasa terdeteksi (belum word-aligned whisper)",
+ "acts": [
+  {
+   "id": "A",
+   "name": "Pembukaan / hook",
+   "segments": [
+    1,
+    3
+   ],
+   "cueWord": 0,
+   "startSec": 0.0,
+   "endSec": 12.489
+  },
+  {
+   "id": "B",
+   "name": "Pengenalan Agus & Rozak",
+   "segments": [
+    4,
+    12
+   ],
+   "cueWord": 26,
+   "startSec": 12.998,
+   "endSec": 55.728
+  },
+  {
+   "id": "C",
+   "name": "Perbedaan metode",
+   "segments": [
+    13,
+    19
+   ],
+   "cueWord": 118,
+   "startSec": 56.592,
+   "endSec": 85.507
+  },
+  {
+   "id": "D",
+   "name": "Dialog dua petani",
+   "segments": [
+    20,
+    30
+   ],
+   "cueWord": 178,
+   "startSec": 86.173,
+   "endSec": 122.489
+  },
+  {
+   "id": "E",
+   "name": "Pertumbuhan tanaman",
+   "segments": [
+    31,
+    33
+   ],
+   "cueWord": 255,
+   "startSec": 123.308,
+   "endSec": 132.701
+  },
+  {
+   "id": "F",
+   "name": "Konflik hama",
+   "segments": [
+    34,
+    39
+   ],
+   "cueWord": 276,
+   "startSec": 133.264,
+   "endSec": 156.72
+  },
+  {
+   "id": "G",
+   "name": "Plot twist",
+   "segments": [
+    40,
+    42
+   ],
+   "cueWord": 326,
+   "startSec": 157.349,
+   "endSec": 174.807
+  },
+  {
+   "id": "H",
+   "name": "Penjelasan Push-Pull",
+   "segments": [
+    43,
+    47
+   ],
+   "cueWord": 362,
+   "startSec": 175.328,
+   "endSec": 196.178
+  },
+  {
+   "id": "I",
+   "name": "Penutup",
+   "segments": [
+    48,
+    48
+   ],
+   "cueWord": 405,
+   "startSec": 196.793,
+   "endSec": 206.028
+  }
+ ],
+ "segments": [
+  {
+   "id": 1,
+   "act": "A",
+   "startSec": 0.0,
+   "endSec": 3.114,
+   "startFrame": 0,
+   "endFrame": 93,
+   "wordStart": 0,
+   "wordEnd": 7,
+   "text": "DUA PETANI INI MENANAM JAGUNG DENGAN CARA BERBEDA."
+  },
+  {
+   "id": 2,
+   "act": "A",
+   "startSec": 3.633,
+   "endSec": 7.13,
+   "startFrame": 109,
+   "endFrame": 214,
+   "wordStart": 8,
+   "wordEnd": 14,
+   "text": "TAPI SATU KEPUTUSAN MEMBUAT AGUS BERUBAH PIKIRAN."
+  },
+  {
+   "id": 3,
+   "act": "A",
+   "startSec": 8.23,
+   "endSec": 12.489,
+   "startFrame": 247,
+   "endFrame": 375,
+   "wordStart": 15,
+   "wordEnd": 25,
+   "text": "Di sebuah desa, hiduplah dua orang petani bernama Agus dan Rozak."
+  },
+  {
+   "id": 4,
+   "act": "B",
+   "startSec": 12.998,
+   "endSec": 17.338,
+   "startFrame": 390,
+   "endFrame": 520,
+   "wordStart": 26,
+   "wordEnd": 35,
+   "text": "Keduanya sama-sama memiliki lahan pertanian dengan luas yang hampir sama."
+  },
+  {
+   "id": 5,
+   "act": "B",
+   "startSec": 17.84,
+   "endSec": 23.678,
+   "startFrame": 535,
+   "endFrame": 710,
+   "wordStart": 36,
+   "wordEnd": 51,
+   "text": "Mereka juga menanam jenis jagung yang sama dan memulai musim tanam pada waktu yang hampir bersamaan."
+  },
+  {
+   "id": 6,
+   "act": "B",
+   "startSec": 24.207,
+   "endSec": 27.24,
+   "startFrame": 726,
+   "endFrame": 817,
+   "wordStart": 52,
+   "wordEnd": 59,
+   "text": "Namun, ada satu perbedaan menarik di antara keduanya."
+  },
+  {
+   "id": 7,
+   "act": "B",
+   "startSec": 27.904,
+   "endSec": 31.88,
+   "startFrame": 837,
+   "endFrame": 956,
+   "wordStart": 60,
+   "wordEnd": 69,
+   "text": "Agus adalah petani yang menyukai cara bertani seperti kebanyakan orang."
+  },
+  {
+   "id": 8,
+   "act": "B",
+   "startSec": 32.34,
+   "endSec": 38.52,
+   "startFrame": 970,
+   "endFrame": 1156,
+   "wordStart": 70,
+   "wordEnd": 82,
+   "text": "Baginya, selama tanah diolah dengan baik, benih ditanam, pupuk diberikan, dan tanaman dirawat,"
+  },
+  {
+   "id": 9,
+   "act": "B",
+   "startSec": 38.979,
+   "endSec": 41.135,
+   "startFrame": 1169,
+   "endFrame": 1234,
+   "wordStart": 83,
+   "wordEnd": 87,
+   "text": "maka hasil panen akan mengikuti."
+  },
+  {
+   "id": 10,
+   "act": "B",
+   "startSec": 41.852,
+   "endSec": 45.536,
+   "startFrame": 1256,
+   "endFrame": 1366,
+   "wordStart": 88,
+   "wordEnd": 95,
+   "text": "Sementara itu, Rozak punya kebiasaan yang sedikit berbeda."
+  },
+  {
+   "id": 11,
+   "act": "B",
+   "startSec": 45.955,
+   "endSec": 50.051,
+   "startFrame": 1379,
+   "endFrame": 1502,
+   "wordStart": 96,
+   "wordEnd": 105,
+   "text": "Dia sering mencari informasi tentang teknik pertanian dari berbagai negara."
+  },
+  {
+   "id": 12,
+   "act": "B",
+   "startSec": 50.543,
+   "endSec": 55.728,
+   "startFrame": 1516,
+   "endFrame": 1672,
+   "wordStart": 106,
+   "wordEnd": 117,
+   "text": "Bahkan, terkadang dia mencoba metode yang menurut orang-orang di sekitarnya terdengar aneh."
+  },
+  {
+   "id": 13,
+   "act": "C",
+   "startSec": 56.592,
+   "endSec": 61.083,
+   "startFrame": 1698,
+   "endFrame": 1832,
+   "wordStart": 118,
+   "wordEnd": 127,
+   "text": "Ketika musim tanam tiba, Agus mulai mempersiapkan lahannya seperti biasa."
+  },
+  {
+   "id": 14,
+   "act": "C",
+   "startSec": 61.568,
+   "endSec": 66.326,
+   "startFrame": 1847,
+   "endFrame": 1990,
+   "wordStart": 128,
+   "wordEnd": 137,
+   "text": "Dia membersihkan tanah, membuat barisan tanam, kemudian menanam benih jagung."
+  },
+  {
+   "id": 15,
+   "act": "C",
+   "startSec": 66.925,
+   "endSec": 68.956,
+   "startFrame": 2008,
+   "endFrame": 2069,
+   "wordStart": 138,
+   "wordEnd": 143,
+   "text": "Rozak juga melakukan hal yang sama."
+  },
+  {
+   "id": 16,
+   "act": "C",
+   "startSec": 69.453,
+   "endSec": 74.692,
+   "startFrame": 2084,
+   "endFrame": 2241,
+   "wordStart": 144,
+   "wordEnd": 154,
+   "text": "Namun, ketika orang-orang melihat lahannya, mereka menemukan sesuatu yang tidak biasa."
+  },
+  {
+   "id": 17,
+   "act": "C",
+   "startSec": 75.261,
+   "endSec": 80.288,
+   "startFrame": 2258,
+   "endFrame": 2409,
+   "wordStart": 155,
+   "wordEnd": 165,
+   "text": "Di antara barisan jagung, Rozak justru menanam tanaman lain bernama Desmodium."
+  },
+  {
+   "id": 18,
+   "act": "C",
+   "startSec": 80.799,
+   "endSec": 81.63,
+   "startFrame": 2424,
+   "endFrame": 2449,
+   "wordStart": 166,
+   "wordEnd": 168,
+   "text": "Bukan hanya itu,"
+  },
+  {
+   "id": 19,
+   "act": "C",
+   "startSec": 81.999,
+   "endSec": 85.507,
+   "startFrame": 2460,
+   "endFrame": 2565,
+   "wordStart": 169,
+   "wordEnd": 177,
+   "text": "di bagian pinggir lahannya, dia juga menanam rumput Napier."
+  },
+  {
+   "id": 20,
+   "act": "D",
+   "startSec": 86.173,
+   "endSec": 88.864,
+   "startFrame": 2585,
+   "endFrame": 2666,
+   "wordStart": 178,
+   "wordEnd": 183,
+   "text": "Melihat hal tersebut, Agus merasa penasaran."
+  },
+  {
+   "id": 21,
+   "act": "D",
+   "startSec": 89.348,
+   "endSec": 90.434,
+   "startFrame": 2680,
+   "endFrame": 2713,
+   "wordStart": 184,
+   "wordEnd": 186,
+   "text": "Dia kemudian bertanya,"
+  },
+  {
+   "id": 22,
+   "act": "D",
+   "startSec": 90.926,
+   "endSec": 91.238,
+   "startFrame": 2728,
+   "endFrame": 2737,
+   "wordStart": 187,
+   "wordEnd": 187,
+   "text": "\"Zak,"
+  },
+  {
+   "id": 23,
+   "act": "D",
+   "startSec": 91.601,
+   "endSec": 94.973,
+   "startFrame": 2748,
+   "endFrame": 2849,
+   "wordStart": 188,
+   "wordEnd": 198,
+   "text": "kenapa kamu malah menanam rumput dan tanaman lain di antara jagung?"
+  },
+  {
+   "id": 24,
+   "act": "D",
+   "startSec": 95.425,
+   "endSec": 98.644,
+   "startFrame": 2863,
+   "endFrame": 2959,
+   "wordStart": 199,
+   "wordEnd": 207,
+   "text": "Bukannya lebih baik seluruh lahan digunakan untuk menanam jagung?\""
+  },
+  {
+   "id": 25,
+   "act": "D",
+   "startSec": 99.354,
+   "endSec": 100.651,
+   "startFrame": 2981,
+   "endFrame": 3020,
+   "wordStart": 208,
+   "wordEnd": 210,
+   "text": "Rozak hanya tersenyum."
+  },
+  {
+   "id": 26,
+   "act": "D",
+   "startSec": 101.087,
+   "endSec": 104.867,
+   "startFrame": 3033,
+   "endFrame": 3146,
+   "wordStart": 211,
+   "wordEnd": 219,
+   "text": "Dia menjelaskan bahwa tanaman tersebut bukan sekadar penghias lahan."
+  },
+  {
+   "id": 27,
+   "act": "D",
+   "startSec": 105.344,
+   "endSec": 111.068,
+   "startFrame": 3160,
+   "endFrame": 3332,
+   "wordStart": 220,
+   "wordEnd": 232,
+   "text": "Dia sedang mencoba menerapkan sebuah teknik pertanian yang dikenal dengan nama Push-Pull Technology."
+  },
+  {
+   "id": 28,
+   "act": "D",
+   "startSec": 111.776,
+   "endSec": 114.548,
+   "startFrame": 3353,
+   "endFrame": 3436,
+   "wordStart": 233,
+   "wordEnd": 238,
+   "text": "Namun, Agus belum terlalu memahami maksudnya."
+  },
+  {
+   "id": 29,
+   "act": "D",
+   "startSec": 115.016,
+   "endSec": 118.174,
+   "startFrame": 3450,
+   "endFrame": 3545,
+   "wordStart": 239,
+   "wordEnd": 245,
+   "text": "Baginya, menanam jagung saja sudah cukup merepotkan."
+  },
+  {
+   "id": 30,
+   "act": "D",
+   "startSec": 118.563,
+   "endSec": 122.489,
+   "startFrame": 3557,
+   "endFrame": 3675,
+   "wordStart": 246,
+   "wordEnd": 254,
+   "text": "Sekarang Rozak justru menambah pekerjaan dengan menanam tanaman lain."
+  },
+  {
+   "id": 31,
+   "act": "E",
+   "startSec": 123.308,
+   "endSec": 124.403,
+   "startFrame": 3699,
+   "endFrame": 3732,
+   "wordStart": 255,
+   "wordEnd": 257,
+   "text": "Waktu pun berlalu."
+  },
+  {
+   "id": 32,
+   "act": "E",
+   "startSec": 124.866,
+   "endSec": 126.82,
+   "startFrame": 3746,
+   "endFrame": 3805,
+   "wordStart": 258,
+   "wordEnd": 262,
+   "text": "Tanaman jagung mereka mulai tumbuh."
+  },
+  {
+   "id": 33,
+   "act": "E",
+   "startSec": 127.297,
+   "endSec": 132.701,
+   "startFrame": 3819,
+   "endFrame": 3981,
+   "wordStart": 263,
+   "wordEnd": 275,
+   "text": "Daunnya semakin tinggi, dan lahan yang sebelumnya kosong kini berubah menjadi hamparan hijau."
+  },
+  {
+   "id": 34,
+   "act": "F",
+   "startSec": 133.264,
+   "endSec": 137.215,
+   "startFrame": 3998,
+   "endFrame": 4116,
+   "wordStart": 276,
+   "wordEnd": 284,
+   "text": "Sampai akhirnya, sesuatu yang tidak mereka harapkan mulai terjadi."
+  },
+  {
+   "id": 35,
+   "act": "F",
+   "startSec": 137.696,
+   "endSec": 141.695,
+   "startFrame": 4131,
+   "endFrame": 4251,
+   "wordStart": 285,
+   "wordEnd": 294,
+   "text": "Lahan jagung di sekitar desa mulai diserang serangga penggerek batang."
+  },
+  {
+   "id": 36,
+   "act": "F",
+   "startSec": 142.143,
+   "endSec": 145.809,
+   "startFrame": 4264,
+   "endFrame": 4374,
+   "wordStart": 295,
+   "wordEnd": 302,
+   "text": "Hama tersebut menyerang tanaman dan dapat mengganggu pertumbuhannya."
+  },
+  {
+   "id": 37,
+   "act": "F",
+   "startSec": 146.459,
+   "endSec": 147.703,
+   "startFrame": 4394,
+   "endFrame": 4431,
+   "wordStart": 303,
+   "wordEnd": 305,
+   "text": "Agus mulai khawatir."
+  },
+  {
+   "id": 38,
+   "act": "F",
+   "startSec": 148.128,
+   "endSec": 151.357,
+   "startFrame": 4444,
+   "endFrame": 4541,
+   "wordStart": 306,
+   "wordEnd": 313,
+   "text": "Dia harus mengeluarkan biaya tambahan untuk pengendalian hama."
+  },
+  {
+   "id": 39,
+   "act": "F",
+   "startSec": 151.805,
+   "endSec": 156.72,
+   "startFrame": 4554,
+   "endFrame": 4702,
+   "wordStart": 314,
+   "wordEnd": 325,
+   "text": "Sementara itu, dia juga harus memastikan tanaman jagungnya tetap tumbuh dengan baik."
+  },
+  {
+   "id": 40,
+   "act": "G",
+   "startSec": 157.349,
+   "endSec": 161.802,
+   "startFrame": 4720,
+   "endFrame": 4854,
+   "wordStart": 326,
+   "wordEnd": 334,
+   "text": "Namun, Rozak ternyata sudah mempersiapkan sesuatu sejak awal penanaman."
+  },
+  {
+   "id": 41,
+   "act": "G",
+   "startSec": 162.214,
+   "endSec": 166.628,
+   "startFrame": 4866,
+   "endFrame": 4999,
+   "wordStart": 335,
+   "wordEnd": 344,
+   "text": "Inilah alasan sebenarnya mengapa dia menanam Desmodium dan rumput Napier."
+  },
+  {
+   "id": 42,
+   "act": "G",
+   "startSec": 166.892,
+   "endSec": 174.807,
+   "startFrame": 5007,
+   "endFrame": 5244,
+   "wordStart": 345,
+   "wordEnd": 361,
+   "text": "Desmodium yang ditanam di antara jagung dapat membantu mengusir atau mengganggu perilaku hama tertentu, termasuk penggerek batang."
+  },
+  {
+   "id": 43,
+   "act": "H",
+   "startSec": 175.328,
+   "endSec": 179.961,
+   "startFrame": 5260,
+   "endFrame": 5399,
+   "wordStart": 362,
+   "wordEnd": 373,
+   "text": "Sedangkan rumput Napier yang ditanam di pinggir lahan berfungsi sebagai tanaman perangkap."
+  },
+  {
+   "id": 44,
+   "act": "H",
+   "startSec": 180.53,
+   "endSec": 184.427,
+   "startFrame": 5416,
+   "endFrame": 5533,
+   "wordStart": 374,
+   "wordEnd": 383,
+   "text": "Rumput ini menarik sebagian serangga untuk meletakkan telurnya di sana."
+  },
+  {
+   "id": 45,
+   "act": "H",
+   "startSec": 184.956,
+   "endSec": 188.535,
+   "startFrame": 5549,
+   "endFrame": 5656,
+   "wordStart": 384,
+   "wordEnd": 389,
+   "text": "Kombinasi keduanya dikenal sebagai Push-Pull Technology."
+  },
+  {
+   "id": 46,
+   "act": "H",
+   "startSec": 189.074,
+   "endSec": 192.518,
+   "startFrame": 5672,
+   "endFrame": 5776,
+   "wordStart": 390,
+   "wordEnd": 397,
+   "text": "Push berarti mendorong hama menjauh dari tanaman utama."
+  },
+  {
+   "id": 47,
+   "act": "H",
+   "startSec": 192.994,
+   "endSec": 196.178,
+   "startFrame": 5790,
+   "endFrame": 5885,
+   "wordStart": 398,
+   "wordEnd": 404,
+   "text": "Pull berarti menarik hama menuju tanaman perangkap."
+  },
+  {
+   "id": 48,
+   "act": "I",
+   "startSec": 196.793,
+   "endSec": 206.028,
+   "startFrame": 5904,
+   "endFrame": 6181,
+   "wordStart": 405,
+   "wordEnd": 423,
+   "text": "Jadi, alih-alih hanya mengandalkan pengendalian setelah hama menyerang, Rozak membangun sistem tanaman yang membantu mengurangi tekanan hama sejak awal."
+  }
+ ]
+}

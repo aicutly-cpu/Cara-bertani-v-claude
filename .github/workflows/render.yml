@@ -1,0 +1,60 @@
+name: Render Video (manual)
+
+on:
+  workflow_dispatch:
+    inputs:
+      concurrency:
+        description: 'Render concurrency'
+        required: false
+        default: '4'
+        type: string
+      frames:
+        description: 'Frame range to render (e.g. "0-300", leave empty for full video)'
+        required: false
+        default: ''
+        type: string
+
+jobs:
+  render:
+    name: Render Video
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Build video data
+        run: npx tsx scripts/build-video.ts projects/dua_petani
+
+      - name: Render video
+        run: |
+          FRAMES_ARG=""
+          if [ -n "${{ inputs.frames }}" ]; then
+            FRAMES_ARG="--frames=${{ inputs.frames }}"
+          fi
+          npx remotion render src/index.ts Final \
+            --props=projects/dua_petani/final.json \
+            --concurrency=${{ inputs.concurrency }} \
+            --gl=angle \
+            --output=out/dua_petani.mp4 \
+            $FRAMES_ARG
+
+      - name: Upload video
+        uses: actions/upload-artifact@v4
+        with:
+          name: dua-petani-video
+          path: out/dua_petani.mp4
+          retention-days: 7

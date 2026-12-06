@@ -1,0 +1,30 @@
+{
+  "name": "dua-petani-video",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Animasi 3D blocky: Dua Petani (Agus & Rozak) — Push-Pull farming. Remotion + Three.js.",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "npx tsx scripts/build-video.ts projects/dua_petani",
+    "preview": "npx remotion preview src/index.ts",
+    "validate": "cd projects/dua_petani && python validate_story.py",
+    "render": "npx remotion render src/index.ts Final --props=projects/dua_petani/final.json --concurrency=4 --gl=angle --output=out/dua_petani.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.545",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.545",
+    "three": "0.187.0",
+    "tsx": "^4.23.15",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/three": "0.187.0",
+    "typescript": "5.9.3"
+  },
+  "allowScripts": {
+    "esbuild@0.28.1": true
+  }
+}
