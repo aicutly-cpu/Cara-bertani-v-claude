@@ -37,8 +37,9 @@ jobs:
           fi
           npx remotion render src/index.ts Final \
             --props=projects/dua_petani/final.json \
-            --concurrency=2 \
+            --concurrency=1 \
             --gl=swangle \
+            --timeout=180000 \
             --output=out/dua_petani.mp4 \
             $FRAMES_ARG
 
