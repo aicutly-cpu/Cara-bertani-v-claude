@@ -8,6 +8,11 @@ on:
         required: false
         default: ''
         type: string
+      scale:
+        description: 'Skala resolusi (0.444 = 480p dari 1080p, 0.667 = 480p dari 720p, 1 = penuh)'
+        required: false
+        default: '0.444'
+        type: string
 
 jobs:
   render:
@@ -32,16 +37,21 @@ jobs:
       - run: npx tsx scripts/build-video.ts projects/dua_petani
 
       - name: Render video
+        env:
+          FRAMES_IN: ${{ inputs.frames }}
+          SCALE_IN: ${{ inputs.scale }}
         run: |
           FRAMES_ARG=""
-          if [ -n "${{ inputs.frames }}" ]; then
-            FRAMES_ARG="--frames=${{ inputs.frames }}"
+          if [ -n "$FRAMES_IN" ]; then
+            FRAMES_ARG="--frames=$FRAMES_IN"
           fi
+          SCALE="${SCALE_IN:-1}"
           npx remotion render src/index.ts Final \
             --props=projects/dua_petani/final.json \
             --concurrency=1 \
             --gl=swangle \
             --timeout=180000 \
+            --scale="$SCALE" \
             --output=out/dua_petani.mp4 \
             $FRAMES_ARG
 
