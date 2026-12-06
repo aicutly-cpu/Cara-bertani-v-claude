@@ -48,7 +48,7 @@ jobs:
           npx remotion render src/index.ts Final \
             --props=projects/dua_petani/final.json \
             --concurrency=${{ inputs.concurrency }} \
-            --gl=angle \
+            --gl=swangle \
             --chromium-flags="--disable-gpu-sandbox --use-gl=angle --use-angle=swiftshader" \
             --output=out/dua_petani.mp4 \
             $FRAMES_ARG
