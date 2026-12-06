@@ -38,7 +38,7 @@ export const shotSpec = z.object({
   id: z.string(),
   frames: z.number().int().positive(),
   set: z.string(),
-  setParams: z.record(z.unknown()).optional(),
+  setParams: z.record(z.string(), z.unknown()).optional(),
   look: z.string(),
   actors: z.array(actorSpec),
   camera: z.object({ fov: z.number().min(10).max(100).optional(), keys: z.array(camKey).min(1), shake: z.array(shake).optional(), roll: z.number().optional() }).strict(),
@@ -52,7 +52,7 @@ export const shotSpec = z.object({
     mood: z.string().optional(), walk: z.number().min(0).max(1).optional(), walkDir: z.number().optional(), bothWays: z.boolean().optional(), speed: z.number().optional(), run: z.boolean().optional(),
   }).strict()).optional(),
   /** per-shot overrides of the look preset (merged per top-level key: sky, fog, lights, post) */
-  lookOverrides: z.record(z.unknown()).optional(),
+  lookOverrides: z.record(z.string(), z.unknown()).optional(),
   /** "auto" (default) blurs frames where the camera turns or travels fast; "off"; or explicit local frame ranges */
   motionBlur: z.union([z.literal("auto"), z.literal("off"), z.array(z.tuple([z.number(), z.number()]))]).optional(),
   /** local frame shown on the shot's first frame (default 0). Storyboards use it to show one chosen frame per shot */
